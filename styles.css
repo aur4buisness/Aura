@@ -1,0 +1,159 @@
+body{
+    background-image: url('Main_Wallpaper.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Desktop Styles */
+.typewriter-container {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.design {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 6rem;
+  color: whitesmoke;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 2px solid #ff7675;
+  animation: typing 3s steps(30, end) forwards, blink 0.7s step-end infinite;
+  width: fit-content;
+  margin: 0 auto;
+  font-style: italic;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  50% { border-color: transparent }
+}
+
+
+
+
+.welcome {
+    text-align: center;
+    margin-top: 200px;
+    color: whitesmoke;
+    font-size: 3rem;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: transparent;
+    font-style: initial;
+    margin-bottom: 0;
+    animation: fadeIn 2s ease-in-out;
+    
+}
+
+.nav_buttons {
+    text-align: center;
+    margin-top: 10px;
+    color: whitesmoke;
+    font-size: 1.5rem;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: transparent;
+    border-radius: 2px;
+    border: 1px solid whitesmoke;
+    transition: background-color 1s ease-in-out;
+    cursor: pointer;
+    display: inline-block;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+.nav_buttons:hover {
+    background-color: thistle;
+    color: black;
+}
+
+.tagline {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 0;
+    color: whitesmoke;
+    font-size: 1.2rem;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: transparent;
+    animation: fadeIn 2s ease-in-out;
+}
+#bgVideo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1;
+  filter: brightness(0.4); /* Optional: darken the video */
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideOut {
+    to { transform: translateX(100%); opacity: 0; }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    .design {
+        font-size: 3rem;
+        margin-top: 20px;
+    }
+
+    .welcome {
+        font-size: 2rem;
+        margin-top: 100px;
+    }
+
+    .nav_buttons {
+        display: block;
+        width: 80vw;
+        margin: 10px auto;
+        font-size: 1.2rem;
+    }
+
+    .tagline {
+        font-size: 1rem;
+        margin: 10px 20px;
+    }
+}
+@keyframes borderColorChange {
+    0% {border-color: lightblue;}
+    10% {border-color: lightgreen;}
+    20%{ border-color: lightyellow;}
+    30% {border-color: lightsalmon}
+    40% {border-color: lightpink;}
+    50% {border-color: plum;}
+    60% {border-color: purple;}
+    70% {border-color: red;}
+    80% {border-color: lightyellow}
+    90% {border-color: lightgreen;}
+    100% {border-color: lightblue;}
+}
+@keyframes ColorChange {
+    0% {color: lightblue;}
+    10% {color: lightgreen;}
+    20%{ color: lightyellow;}
+    30% {color: lightsalmon}
+    40% {color: lightpink;}
+    50% {color: plum;}
+    60% {color: purple;}
+    70% {color: red;}
+    80% {color: lightyellow}
+    90% {color: lightgreen;}
+    100% {color: lightblue;}
+}
+

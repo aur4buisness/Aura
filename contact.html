@@ -1,0 +1,73 @@
+<html>
+    <head> 
+        <title>Conctact Us</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="contact.css">
+        <link rel="icon" href="minimal.jpg" type="image/x-icon">
+        <script src="contact.js"></script>
+        <style>
+            
+                body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(-45deg, lime, blue,purple,red);
+  background-size: 400% 400%;
+  animation: gradientShift 10s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+            
+        </style>
+    </head>
+
+    <body>
+        <center>
+        <nav id="navbar">
+            
+                <button class="nav_buttons" id="startBtn" onclick="window.location.href='signup.html'">Start Aur4</button>
+                <button class="nav_buttons">My Buisness</button>
+                <button class="nav_buttons" onclick="window.location.href='contact.html'">Contact Us</button>
+                <button class="nav_buttons" onclick="window.location.href='about.html'">About Aur4</button>
+            
+
+        </nav>
+
+        <div id="contactDiv">
+            <h1 class="title">Get in touch with us!</h1>
+            <h3 class="title">If you would like to reach out to us, please use the following methods</h3>
+            <div id="methodsDiv">
+            <label id="em" class="label">Email: aur4.buisness@gmail.com</label>
+            <br>
+            <br>
+            <label id="num" class="label">Phone #: 317-666-0373</label>
+            <br>
+            <br>
+            <label id="ig" class="label">Instagram: @jishnu.c22</label>
+            <br>
+            <br>
+            <label id="tt" class="label">Tiktok: @Jishnu.Chaudhari</label>
+            </div>
+        </div>
+
+        <button id="btn" onclick="window.location.href='index.html'">
+            <img src="minimal.jpg" id="btnFav">
+            Aur4.Buisness
+        </button>
+        </center>
+        
+
+        
+      
+            
+    </body>
+</html>
